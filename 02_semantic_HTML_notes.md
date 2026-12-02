@@ -169,7 +169,7 @@ CSS
 
 #### Dates and Times `<time></time>`
 * Time element is used to represent time for display
- * Operating solo it just alerts screen readers and gives semantic meaning to the text you input
+  * Operating solo it just alerts screen readers and gives semantic meaning to the text you input
 * `datetime` attribute shares the time value in a machine readable format
  * must be a valid year, valid month, valid time, local date, global date, or valid duration string
  * ISO 8601 format. ISO 8601 is an international standard to represent dates and times.
@@ -213,13 +213,13 @@ CSS
 
 ### Unarticulated Annotation `<u></u>` (Underline)
 * element is used to mark a span of text that has a non-textual annotation
- * meaning it needs to be visually offset from surrounding text without conveying extra vocal emphasis or importance
-* Propper Uses:
- * Highlighting spelling mistakes.
-  * Wrap misspelled words in `<u>` to mimic how word processors flag typos (often paired with CSS to create a red wavy underline).
- * Marking proper names in Chinese text.
-  * In Chinese typography, a proper name mark (zhuānmínghào) is an underline used to identify the names of people, places, or organizations.
- * Grammatical errors
+  * meaning it needs to be visually offset from surrounding text without conveying extra vocal emphasis or importance
+* Proper Uses:
+  * Highlighting spelling mistakes.
+    * Wrap misspelled words in `<u>` to mimic how word processors flag typos (often paired with CSS to create a red wavy underline).
+  * Marking proper names in Chinese text.
+    * In Chinese typography, a proper name mark (zhuānmínghào) is an underline used to identify the names of people, places, or organizations.
+  * Grammatical errors
 * If you want to style a piece of text with an underline, you should use CSS instead of HTML.
 ```
 <p>
@@ -230,28 +230,28 @@ CSS
 ### Strikethrough Element `<s></s>`
 * should be used to represent when text is no longer accurate or relevant
 * Proper Uses:
- * Outdated Prices & Discounts.
-  * Showing an original price next to a new sale price.
- * Sold-Out or Unavailable Items.
-  * Crossing off event tickets, limited-edition items, or schedule slots that are no longer available.
+  * Outdated Prices & Discounts.
+    * Showing an original price next to a new sale price.
+  * Sold-Out or Unavailable Items.
+    * Crossing off event tickets, limited-edition items, or schedule slots that are no longer available.
  * Superseded Information.
-  * Marking old deadlines, retired rules, or outdated announcements while keeping the original text visible for context.
+    * Marking old deadlines, retired rules, or outdated announcements while keeping the original text visible for context.
 
 ### Ruby element `<ruby></ruby>`
 * used to display small text annotations directly above, below, or next to the main text.
 * It is completely unrelated to the Ruby programming language; the name comes from a traditional typesetting measurement for very small print.
 * Primary Uses
- * East Asian pronunciation guides.
-  * Its main purpose is showing how to read logographic characters, such as Japanese furigana above kanji or Chinese pinyin.
- * Language learning and phonetics.
-  * It works well for displaying phonetic spellings above unfamiliar foreign words or tricky names.
- * Short inline notes or definitions.
-  * You can place brief translations, acronym expansions, or quick context directly over specific words without cluttering the main sentence.
+  * East Asian pronunciation guides.
+    * Its main purpose is showing how to read logographic characters, such as Japanese furigana above kanji or Chinese pinyin.
+  * Language learning and phonetics.
+    * It works well for displaying phonetic spellings above unfamiliar foreign words or tricky names.
+  * Short inline notes or definitions.
+    * You can place brief translations, acronym expansions, or quick context directly over specific words without cluttering the main sentence.
 
 * How It Works
- * A `<ruby>` block wraps the main text along with two companion tags:
-  * `<rt>` (Ruby Text). Holds the small annotation text that sits above the base word. 
-  * `<rp>` (Ruby Parentheses). Optional fallback tags that wrap parentheses around the `<rt>` text so older browsers or screen readers without ruby layout support still read it cleanly inline
+  * A `<ruby>` block wraps the main text along with two companion tags:
+    * `<rt>` (Ruby Text). Holds the small annotation text that sits above the base word. 
+    * `<rp>` (Ruby Parentheses). Optional fallback tags that wrap parentheses around the `<rt>` text so older browsers or screen readers without ruby layout support still read it cleanly inline
 
 * Example
 ```

@@ -200,7 +200,14 @@ CSS
 * It is important to note that the superscript element should only be used for typographical reasons.
 * If you want to style a piece of text with a raised baseline, then you should use CSS instead of the superscript element.
 
-### Showing Code visually `<code></code>`
-* Used for a code snippets or a small piece inline with the rest of the text.
-* 
+### Showing Code Snippets Inline `<code></code>`
+* Used for code snippets or a small piece inline with the rest of the text.
+
+### Showing Code Blocks `<pre><code>code stuff</code></pre>`
+* Use a pre element or preformatted text element
+* unlike `<p>`, which collapse multiple spaces and ignore line breaks, `<pre>` preserves all whitespace, tabs, and newlines
+ * Fixed-width font. Browsers render <pre> content in a default monospace font where every character takes up the same horizontal space.
+ * Block-level display. It starts on a new line and stretches across the full available width.
+ * Leading newline rule. If you place a line break immediately after the opening `<pre>` tag, the HTML parser automatically strips that first newline so your block doesn't start with an unwanted blank line.
+ * No automatic line wrapping. Long lines will extend past the edge of the container rather than wrapping, often requiring horizontal scrolling unless styled otherwise with CSS.
 

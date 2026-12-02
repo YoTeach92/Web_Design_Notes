@@ -192,14 +192,15 @@ CSS
 
 ## Special Situations
 
-### Subscript <sub></sub>
+### Subscript `<sub></sub>`
 * Puts script smaller and lower
 
-### Superscript <sup></sup>
+### Superscript `<sup></sup>`
 * Puts the script smaller and higher (like exponents)
 * It is important to note that the superscript element should only be used for typographical reasons.
 * If you want to style a piece of text with a raised baseline, then you should use CSS instead of the superscript element.
 
-### Showing Code visually <code></code>
-
+### Showing Code visually `<code></code>`
+* Used for a code snippets or a small piece inline with the rest of the text.
+* 
 

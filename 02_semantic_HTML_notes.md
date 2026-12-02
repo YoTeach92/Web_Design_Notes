@@ -211,3 +211,50 @@ CSS
  * Leading newline rule. If you place a line break immediately after the opening `<pre>` tag, the HTML parser automatically strips that first newline so your block doesn't start with an unwanted blank line.
  * No automatic line wrapping. Long lines will extend past the edge of the container rather than wrapping, often requiring horizontal scrolling unless styled otherwise with CSS.
 
+### Unarticulated Annotation `<u></u>` (Underline)
+* element is used to mark a span of text that has a non-textual annotation
+ * meaning it needs to be visually offset from surrounding text without conveying extra vocal emphasis or importance
+* Propper Uses:
+ * Highlighting spelling mistakes.
+  * Wrap misspelled words in `<u>` to mimic how word processors flag typos (often paired with CSS to create a red wavy underline).
+ * Marking proper names in Chinese text.
+  * In Chinese typography, a proper name mark (zhuānmínghào) is an underline used to identify the names of people, places, or organizations.
+ * Grammatical errors
+* If you want to style a piece of text with an underline, you should use CSS instead of HTML.
+```
+<p>
+  You can use the unarticulated annotation element to highlight
+  <u>inccccort</u> <u>spling</u> <u>issses</u>.
+</p>
+```
+### Strikethrough Element `<s></s>`
+* should be used to represent when text is no longer accurate or relevant
+* Proper Uses:
+ * Outdated Prices & Discounts.
+  * Showing an original price next to a new sale price.
+ * Sold-Out or Unavailable Items.
+  * Crossing off event tickets, limited-edition items, or schedule slots that are no longer available.
+ * Superseded Information.
+  * Marking old deadlines, retired rules, or outdated announcements while keeping the original text visible for context.
+
+### Ruby element `<ruby></ruby>`
+* used to display small text annotations directly above, below, or next to the main text.
+* It is completely unrelated to the Ruby programming language; the name comes from a traditional typesetting measurement for very small print.
+* Primary Uses
+ * East Asian pronunciation guides.
+  * Its main purpose is showing how to read logographic characters, such as Japanese furigana above kanji or Chinese pinyin.
+ * Language learning and phonetics.
+  * It works well for displaying phonetic spellings above unfamiliar foreign words or tricky names.
+ * Short inline notes or definitions.
+  * You can place brief translations, acronym expansions, or quick context directly over specific words without cluttering the main sentence.
+
+* How It Works
+ * A `<ruby>` block wraps the main text along with two companion tags:
+  * `<rt>` (Ruby Text). Holds the small annotation text that sits above the base word. 
+  * `<rp>` (Ruby Parentheses). Optional fallback tags that wrap parentheses around the `<rt>` text so older browsers or screen readers without ruby layout support still read it cleanly inline
+
+* Example
+```
+  明日 <rp>(</rp><rt>Ashita</rt><rp>)</rp>
+```
+

@@ -324,6 +324,7 @@ The `<figcaption>` element goes with it to add the text as a single unit
 |src|*URL*|URL of the video source|
 
 ## id attribute
+* `<otherStuff id="name">`
 * allows you to identify the item for future work in CSS and Javascript.
 * This will create a global variable for every html item with an id tag
 * each tag name must be unique for this reason

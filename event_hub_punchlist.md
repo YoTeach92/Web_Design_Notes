@@ -55,40 +55,40 @@ https://cdn.freecodecamp.org/curriculum/labs/past-event2.jpg.
 
 [ ] The first item in the unordered list should have the href set to #upcoming-events.
 
-[ ] 10. The text of the second item in the unordered list should be Past Events.
+[ ] The text of the second item in the unordered list should be Past Events.
 
-[ ] 11. The second item in the unordered list should have the href set to #past-events.
+[ ] The second item in the unordered list should have the href set to #past-events.
 
-[ ] 12. You should have a main element after the header element closing tag.
+[ ] You should have a main element after the header element closing tag.
 
-[ ] 13. Inside the main element, you should have two section elements.
+[ ] Inside the main element, you should have two section elements.
 
-[ ] 14. Your first section element should have an id attribute with the value upcoming-events.
+[ ] Your first section element should have an id attribute with the value upcoming-events.
 
-[ ] 15. Your second section element should have an id attribute with the value past-events.
+[ ] Your second section element should have an id attribute with the value past-events.
 
-[ ] 16. Inside the #upcoming-events section, you should have an h2 element with the text Upcoming Events.
+[ ]  Inside the #upcoming-events section, you should have an h2 element with the text Upcoming Events.
 
-[ ] 17. Inside the #upcoming-events section, you should have two article elements below the h2 element.
+[ ] Inside the #upcoming-events section, you should have two article elements below the h2 element.
 
-[ ] 18. Both of the article elements inside the #upcoming-events section should have an h3 element for the event title.
+[ ] Both of the article elements inside the #upcoming-events section should have an h3 element for the event title.
 
-[ ] 19. Both of the article elements inside the #upcoming-events section should have a paragraph element for the event description.
+[ ] Both of the article elements inside the #upcoming-events section should have a paragraph element for the event description.
 
 
-[ ] 20. Inside the #past-events section, you should have an h2 element with the text Past Events.
+[ ] Inside the #past-events section, you should have an h2 element with the text Past Events.
 
-[ ] 21. Inside the #past-events section, you should have two article elements below the h2 element.
+[ ] Inside the #past-events section, you should have two article elements below the h2 element.
 
-[ ] 22. Both of the article elements inside the #past-events section should have an h3 element for the event title.
+[ ] Both of the article elements inside the #past-events section should have an h3 element for the event title.
 
-[ ] 23. Both of the article elements inside the #past-events section should have a paragraph element for the event description.
+[ ] Both of the article elements inside the #past-events section should have a paragraph element for the event description.
 
-[ ] 24. Both of the article elements inside the #past-events section should have an image element.
+[ ] Both of the article elements inside the #past-events section should have an image element.
 
-[ ] 25. Both of the image elements inside the #past-events section should have the src attribute pointing to an image file.
+[ ] Both of the image elements inside the #past-events section should have the src attribute pointing to an image file.
 
-[ ] 26. Both of the image elements inside the #past-events section should have the alt attribute with a description of the image.
+[ ]  Both of the image elements inside the #past-events section should have the alt attribute with a description of the image.
 
 [ ] 27. Each h3 element should have the event title.
 

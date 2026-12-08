@@ -37,23 +37,23 @@ https://cdn.freecodecamp.org/curriculum/labs/past-event1.jpg.
 https://cdn.freecodecamp.org/curriculum/labs/past-event2.jpg.
 ## Tests:
 
-[ ] 1. You should have a header element.
+[ ] You should have a header element.
 
-[ ] 2. Your header element should come after the opening body tag.
+[ ] Your header element should come after the opening body tag.
 
-[ ] 3. Inside the header element, you should have an h1 element that contains the text Event Hub.
+[ ] Inside the header element, you should have an h1 element that contains the text Event Hub.
 
-[ ] 4. Inside the header element, after the h1 element, you should have a nav element.
+[ ] Inside the header element, after the h1 element, you should have a nav element.
 
-[ ] 5. Your nav element should contain an unordered list of two items.
+[ ] Your nav element should contain an unordered list of two items.
 
-[ ] 6. The first item in the unordered list should be a link.
+[ ] The first item in the unordered list should be a link.
 
-[ ] 7. The second item in the unordered list should be a link.
+[ ] The second item in the unordered list should be a link.
 
-[ ] 8. The text of the first item in the unordered list should be Upcoming Events.
+[ ] The text of the first item in the unordered list should be Upcoming Events.
 
-[ ] 9. The first item in the unordered list should have the href set to #upcoming-events.
+[ ] The first item in the unordered list should have the href set to #upcoming-events.
 
 [ ] 10. The text of the second item in the unordered list should be Past Events.
 

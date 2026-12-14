@@ -267,7 +267,7 @@ Structural hierarchy
 ### Presentational HTML elements: 
 * Elements that define the appearance of content.
 
-###Semantic HTML elements:
+### Semantic HTML elements:
 * Elements that hold meaning and structure.
 
 ### Summary of Elements

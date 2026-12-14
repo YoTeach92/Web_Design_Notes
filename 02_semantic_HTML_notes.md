@@ -261,22 +261,16 @@ CSS
 
 ## Review & Summary
 
-* Structural hierarchy
- * Heading 1
- * 
-  * Heading 2
-  * 
-   * Heading 3
-   *
-    * Heading 4
-     * Heading 5
-      * Heading 6
+Structural hierarchy
+ * Heading 1 --> Heading 2 --> Heading 3 --> Heading 4 --> Heading 5 --> Heading 6
 
 ### Presentational HTML elements: 
 * Elements that define the appearance of content.
 
 ###Semantic HTML elements:
 * Elements that hold meaning and structure.
+
+### Summary of Elements
 
 * **Header element:** used to define the header of a document or section.
 

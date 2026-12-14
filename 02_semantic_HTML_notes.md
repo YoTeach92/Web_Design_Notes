@@ -260,4 +260,75 @@ CSS
 
 
 ## Review & Summary
-* 
+
+* Structural hierarchy
+ * Heading 1
+  * Heading 2
+   * Heading 3
+    * Heading 4
+     * Heading 5
+      * Heading 6
+
+### Presentational HTML elements: 
+* Elements that define the appearance of content.
+###Semantic HTML elements:
+* Elements that hold meaning and structure.
+
+* **Header element:** used to define the header of a document or section.
+
+* **Main element:** used to contain the main content of the web page.
+
+* **Section element:** used to divide up content into smaller sections.
+
+* **Navigation Section (nav) element:** represents a section with navigation links.
+
+* **Article (article) element:** used to represent self-contained, independent content that can stand alone, such as a blog post or news article.
+
+* **Figure element:** used to contain illustrations and diagrams.
+
+* **Emphasis** (em) element: marks text that has stress emphasis.
+
+* **Idiomatic Text** (i) element: used for highlighting alternative voice or mood, idiomatic terms from another language, technical terms, and thoughts.
+
+* **Strong Importance** (strong) element: marks text that has strong importance.
+
+ * **Bring Attention To** (b) element: used to bring attention to text that is not important for the meaning of the content. It's commonly used to highlight keywords in summaries or product names in reviews.
+
+* **Description List** (dl) element: used to represent a list of term-description groupings.
+ * **Description Term** (dt) element: used to represent the term being defined.
+ * **Description Details** (dd) element: used to represent the description of the term.
+
+* **Block Quotation** (blockquote) element: used to represent a section that is quoted from another source. This element has a cite attribute. The value of the cite attribute is the URL of the source.
+
+* **Citation** (cite) element: used to attribute the source of the referenced work visually. Marks up the title of the reference.
+
+* **Inline Quotation** (q) element: used to represent a short inline quotation.
+
+* **Abbreviation** (abbr) element: used to represent an abbreviation. To help users understand what the abbreviation is, you can show its full form, a human readable description, with the title attribute.
+
+* **Contact Address** (address) element: used to represent the contact information.
+* **Line Break** (br) element: used to create a line break within text, such as splitting the lines of a physical address.
+
+* (Date) **Time** (time) element: used to represent a date and/or time. The datetime attribute is used to translate dates and times into a machine-readable format.
+
+* **ISO 8601 Date** (datetime) attribute: used to represent dates and times in a machine-readable format. The standard format is YYYY-MM-DDThh:mm:ss, with the capital T being a separator between the date and time.
+* **Superscript** (sup) element: used to represent superscript text. Common use cases for the sup element would include exponents, superior lettering and ordinal numbers.
+
+* **Subscript** (sub) element: used to represent subscript text. Common use cases for the subscript element include chemical formulas, footnotes, and variable subscripts.
+
+* **Inline Code** (code) element: used to represent a fragment of computer code.
+* **Preformatted Text** (pre) element: represents preformatted text
+
+* **Unarticulated Annotation** (u) element: used to represent a span of inline text which should be rendered in a way that indicates that it has a non-textual annotation.
+
+* **Ruby** Annotation (ruby) element: used for annotating text with pronunciation or meaning explanations. An example usage is for East Asian typography.
+ * Ruby fallback parenthesis (rp) element: used as a fallback for browsers lacking support for displaying ruby annotations.
+ * Ruby text (rt) element: used to indicate text for the ruby annotation. Usually used for pronunciation, or translation details in East Asian typography.
+
+* **Strikethrough** (s) element: used to represent content that is no longer accurate or relevant.
+
+* **tel:** and **mailto:** href schemes: used to create clickable links that open a phone call or compose an email when clicked.
+
+* Internal links: used to link to another section of the page by using href="#id" on an a element and giving the destination element the same id. This is commonly used for skip links, table of contents, or long pages with multiple sections.
+
+
